@@ -1,0 +1,6 @@
+# Dataset (downloaded, see README)
+*.mat
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
